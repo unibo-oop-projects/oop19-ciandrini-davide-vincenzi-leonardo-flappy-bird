@@ -45,14 +45,13 @@ public class ScoreBoardViewController implements Initializable {
     private TableView<User> table;
 
 
-    /**
+    /**F
      * This is the constructor method that initialized all useful variables.
      */
     public ScoreBoardViewController() throws IOException {
         lineCount = getCountLine();
     }
 
-    @SuppressWarnings("unchecked")
     @Override
     public final void initialize(final URL location, final ResourceBundle resources) {
         final TableColumn<User, String> name = new TableColumn<>("UserName");
